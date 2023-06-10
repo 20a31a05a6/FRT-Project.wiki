@@ -1,0 +1,1 @@
+Welcome to the FRT-Project, here we created a Awareness on Sustainable Development that helps the people to identify the problems around world faced by people and also provided the solutions for these problems to be taken to overcome through sustainable environments.
